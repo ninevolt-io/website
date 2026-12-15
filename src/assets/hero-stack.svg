@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 440" aria-hidden="true">
+<g transform="translate(250 282)">
+<path d="M-194 6 V20 Q-194 30 -179 37 L-22 120 Q0 132 22 120 L179 37 Q194 30 194 20 V6Z" fill="#101012"/>
+<path d="M-180 -7 L-22 -90 Q0 -102 22 -90 L180 -7 Q208 7 180 21 L22 104 Q0 116 -22 104 L-180 21 Q-208 7 -180 -7Z" stroke="#101012" stroke-width="3" fill="#B432FE"/>
+</g>
+<g transform="translate(250 203)">
+<path d="M-194 6 V20 Q-194 30 -179 37 L-22 120 Q0 132 22 120 L179 37 Q194 30 194 20 V6Z" fill="#101012"/>
+<path d="M-180 -7 L-22 -90 Q0 -102 22 -90 L180 -7 Q208 7 180 21 L22 104 Q0 116 -22 104 L-180 21 Q-208 7 -180 -7Z" stroke="#101012" stroke-width="3" fill="#e8d2ff"/>
+</g>
+<g transform="translate(250 124)">
+<path d="M-194 6 V20 Q-194 30 -179 37 L-22 120 Q0 132 22 120 L179 37 Q194 30 194 20 V6Z" fill="#101012"/>
+<path d="M-180 -7 L-22 -90 Q0 -102 22 -90 L180 -7 Q208 7 180 21 L22 104 Q0 116 -22 104 L-180 21 Q-208 7 -180 -7Z" stroke="#101012" stroke-width="3" fill="#fffdf8"/>
+</g>
+<path fill="none" stroke="#101012" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M188 114l-38 32 60 17 M285 97l61 17-38 33 M224 174l52-86"/>
+</svg>

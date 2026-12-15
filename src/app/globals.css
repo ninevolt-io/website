@@ -1,26 +1,115 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-ink: #101012;
+  --color-muted: #4e4b52;
+  --color-line: #10101232;
+  --color-orchid: #b432fe;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background: #fffaf4;
+    color: var(--color-ink);
+    font-weight: 500;
+  }
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.064em;
+    font-weight: 800;
+    line-height: 1.03;
+  }
+  h2 {
+    font-size: clamp(2.5rem, 4.4vw, 4.5rem);
+  }
+  h1 span,
+  h2 span {
+    color: var(--color-orchid);
+  }
+  p {
+    max-width: 49ch;
+    color: var(--color-muted);
+    font-size: clamp(1.0625rem, 1.4vw, 1.375rem);
+    line-height: 1.6;
+    letter-spacing: -0.016em;
+  }
+  label {
+    display: block;
+    font-weight: 800;
+  }
+  input,
+  textarea {
+    display: block;
+    margin-top: 0.45rem;
+    width: 100%;
+    background: white;
+    border: 1px solid #847f89;
+    border-radius: 0.625rem;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  :focus-visible {
+    outline: 3px solid #8625bb;
+    outline-offset: 4px;
+  }
+  ::selection {
+    background: #e3c8ff;
+    color: #101012;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .wrap {
+    @apply mx-auto w-[88%] max-w-[1380px];
+  }
+  .band {
+    @apply border-line border-t py-[clamp(3.75rem,6vw,6.25rem)];
+  }
+  .split {
+    @apply grid gap-8 md:grid-cols-2 md:gap-[5%];
+  }
+  .split h2 {
+    font-size: clamp(2.125rem, 3.8vw, 3.75rem);
+  }
+  .label {
+    @apply font-mono text-xs tracking-widest uppercase;
+  }
+  .button {
+    @apply bg-ink inline-flex w-fit cursor-pointer items-center justify-center gap-3 rounded-full px-4 py-3 font-extrabold text-white md:gap-4 md:px-[22px] md:py-[13px];
+  }
+  @media (hover: hover) {
+    a:hover,
+    summary:hover strong {
+      color: #7822a8;
+    }
+    .button:hover {
+      background: #411456;
+      color: white;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    a,
+    .button,
+    summary strong {
+      transition:
+        color 0.18s,
+        background-color 0.18s;
+    }
+    .button svg {
+      transition: transform 0.18s;
+    }
+    .button:hover svg {
+      transform: translate(2px, -2px);
+    }
+  }
 }
