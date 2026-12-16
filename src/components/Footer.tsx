@@ -1,12 +1,20 @@
-export function Footer() {
-  const year = new Date().getFullYear();
+import { contactEmail } from "@/lib/contact";
+import { Brand } from "@/components/Brand";
 
+export function Footer() {
   return (
-    <footer className="border-t border-zinc-200 px-6 py-8 dark:border-zinc-800">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row">
-        <p className="text-sm text-zinc-500 dark:text-zinc-400">
-          © {year} Nine Volt. All rights reserved.
-        </p>
+    <footer className="border-line border-t">
+      <div className="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-5 py-10 text-sm">
+        <Brand />
+        <a className="font-extrabold" href={`mailto:${contactEmail}`}>
+          {contactEmail}
+        </a>
+        <small className="text-muted order-last w-full text-xs md:order-none md:w-auto">
+          © {new Date().getFullYear()} Nine Volt Solutions LLC
+        </small>
+        <a href="#top" className="font-extrabold">
+          Back to top ↑
+        </a>
       </div>
     </footer>
   );

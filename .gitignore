@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# Local planning and client drafts. The public logo kit lives in docs/identity/.
+/docs/*.md
+
 # vercel
 .vercel
 
